@@ -1,0 +1,10 @@
+[project]
+name = "openhands-agent-server"
+version = "0.1.0"
+description = "OpenHands Agent Server"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "openhands-agent-server>=1.7.3",
+    "openhands-tools>=1.7.3",
+]
