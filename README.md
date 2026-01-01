@@ -1,4 +1,4 @@
-# OpenHands Agent Server
+# OpenHands Agent Server Starter
 
 An OpenHands Agent Server for automated repository management.
 

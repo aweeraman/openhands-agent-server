@@ -1036,21 +1036,6 @@ wheels = [
 ]
 
 [[package]]
-name = "hello-agent"
-version = "0.1.0"
-source = { virtual = "." }
-dependencies = [
-    { name = "openhands-agent-server" },
-    { name = "openhands-tools" },
-]
-
-[package.metadata]
-requires-dist = [
-    { name = "openhands-agent-server", specifier = ">=1.7.3" },
-    { name = "openhands-tools", specifier = ">=1.7.3" },
-]
-
-[[package]]
 name = "hf-xet"
 version = "1.2.0"
 source = { registry = "https://pypi.org/simple" }
@@ -1806,6 +1791,21 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/70/3c/f12333413a88a23b0ee7b5b307d46b796708ae578167d401ac99d4253022/openhands_agent_server-1.7.3.tar.gz", hash = "sha256:2c06dc497c38050d445559da2825d4d69fe84af90289c82a95317e45359cc547", size = 58668, upload-time = "2025-12-30T17:49:14.241Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/74/29/0b5a9401238f5f3aee5b974cf78b9b9e5f886641587fc154d6684fd5c180/openhands_agent_server-1.7.3-py3-none-any.whl", hash = "sha256:456e7162cefec8ed7fda61433180b3f867265e15c7151b3a2e3e02546c9d9b6d", size = 70811, upload-time = "2025-12-30T17:49:15.128Z" },
+]
+
+[[package]]
+name = "openhands-agent-server-starter"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "openhands-agent-server" },
+    { name = "openhands-tools" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "openhands-agent-server", specifier = ">=1.7.3" },
+    { name = "openhands-tools", specifier = ">=1.7.3" },
 ]
 
 [[package]]
